@@ -1,0 +1,16 @@
+def string_lengths(strings):
+    return [len(s) for s in strings]
+
+input1 = ['cat', 'car', 'fear', 'center']
+print("Input:")
+print(input1)
+print("Output:")
+print(string_lengths(input1))
+
+print()
+
+input2 = ['cat', 'dog', 'shatter', 'donut', 'at', 'todo', '']
+print("Input:")
+print(input2)
+print("Output:")
+print(string_lengths(input2))
